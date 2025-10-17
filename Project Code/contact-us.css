@@ -1,0 +1,74 @@
+.carousel-img img{
+    width: 100%;
+    padding-top: 3vh;
+}
+.map iframe{
+    width: 100%;
+}
+.adress img{
+    height:30px;
+    width: 30px;
+   
+}
+.information{
+   
+    justify-content: center;
+    flex: 1 1 50%;
+  
+    gap: 10%;
+   display: flex;
+  
+   padding-top: 5vh;
+}
+.form{
+
+ height: 70vh;
+}
+.adress{
+    height: 70vh;
+    display: flex;
+    gap: 2vh;
+    flex-direction: column;
+}
+.i-f{
+    color:#1b66ad;
+     padding: 0 16vh;}
+.placeholder{
+ display: flex;
+    justify-content: space-between;
+    background-color: white;
+}
+.input{
+  
+border-radius: 10px;
+ padding: 1vh 2vh;
+  font-size: 20px;
+  height: 8vh;
+  width: 50vh;
+  background-color:  #ecf2f7;
+  border: none;
+
+}
+.mb-3{
+    padding: 4vh 0 1vh 0;
+}
+.form-control{
+    background-color:  #ecf2f7;
+    border: none;
+    
+}
+
+#button{
+    background-color: #1b66ad; 
+    border-radius: 10px;
+    /* margin: 5vh 0; */
+    font-size: 20px;
+    padding: 1vh 3vh;
+   }
+
+
+/* .a-heading{
+    
+   padding-bottom: 5vh;
+} */
+

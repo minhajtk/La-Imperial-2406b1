@@ -1,0 +1,45 @@
+
+.carousel-img img{
+width: 100%;
+padding-bottom: 5vh;
+}
+
+.brand-card{
+
+ display: flex;
+ flex-direction: column;
+ height: 50vh;
+ width: 50vh;
+
+ 
+
+
+}
+.card {
+  border-radius: 30vh;
+justify-content: center;
+  border-color: #1b66ad;
+
+ 
+}
+.card img{
+  height: 90%;
+  width: 90%;
+
+}
+.container{
+
+  justify-content: center;
+  display: flex;
+
+flex-wrap: wrap;
+ gap: 10vh;
+}
+ .heading2{
+  display: flex;
+  justify-content: center;
+  color:#1b66ad;
+  font-weight: bold;
+  font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  padding-top: 5vh;
+}

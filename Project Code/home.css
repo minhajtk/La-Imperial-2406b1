@@ -1,0 +1,207 @@
+*{
+    padding: 0;
+    margin: 0;
+ font-style:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif ;
+}
+
+/* <!-- navbar start --> */
+
+.img img{
+    height: 12vh;
+    width: 12vh;
+  
+}
+.logo{
+    padding: 1vh 1vh 1vh 5vh;
+}
+.container1{
+    width: 100%;
+    display: flex;
+    gap: 20%;
+    background-color:#1b66ad;
+   
+    grid-template-rows: auto;
+}
+
+
+.navbar-nav{
+    display: flex;
+    gap: 5vh;
+}
+.nav-item a{
+
+    color: white;
+    text-decoration: none;
+    font-weight: bold; 
+    font-size: 24;
+}
+
+
+ 
+ .cart{
+    display: flex;
+ 
+ 
+   
+}
+#cart-count{
+    height: 22px;
+    width: 22px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   border-radius: 22px;
+   background-color: #1b66ad; 
+  font-weight: bold;
+  color: white;
+}
+ /* <!-- navbar end --> */
+
+
+
+ .carousel-inner{
+  
+   width: 100%;
+   height: 100vh;
+  
+
+ }
+ 
+ .heading{
+    padding-top: 5vh;
+    font-size: 42;
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+color: #1b66ad;
+}
+ .logo{
+    padding: 15px 20px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 18vh;
+  }
+ .logo img{
+    height: 90px;
+    
+ }
+ .logo-slider{
+    white-space: nowrap;
+ }
+ .dp{
+    display: flex;
+
+    gap: 3vh;
+   flex-wrap: nowrap;
+ }
+
+ .display {
+   
+    width: 32.35%;
+    height: 100vh;
+    padding-bottom: 5vh;
+ }
+
+    
+    .price{
+        color:#1b66ad;
+        font-weight: bold;
+    font-size: 24px;
+    }
+    .card-title{
+        margin-bottom: 30px;
+    }
+    .card-text{
+        margin-bottom: 30px;
+    }
+
+.footer{
+    background-color:#1b66ad; 
+    
+    display: flex;
+   justify-content: center;
+   color: white;
+   font-size: 18px;
+   font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+padding-top: 25px;
+}
+.paragraph{
+   text-align: center;
+   font-weight: normal;
+   padding: 5vh 0;
+}
+.footer{
+    flex-direction: column;
+  
+}
+.footer-btn{
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+color: white;
+
+}
+.footer-btn span a{
+  text-decoration: none;
+color: white;
+}
+
+.social-icon{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding-top:6.5vh;
+}
+
+    .p-c-category{
+        display: flex;
+        gap: 2vh;
+    }
+    .card-img-top{
+        height: 40vh;
+    }
+    .card-title{
+        height: 7vh;
+    }
+    h3{
+        font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        padding-left: 5vh;
+    }
+   .navbar{
+    padding: 0;
+   }
+   
+/* blogs css start here */
+.blogs{
+    display: flex;
+   justify-content: center;
+    gap: 5vh;
+    padding-bottom: 2vh;
+}
+.video{
+    display: flex;
+    flex-direction: column;
+    gap: 5vh;
+    width: 100%; 
+}
+.video iframe{
+    height: 50vh;
+    border-radius: 10px;
+   
+}
+.heading1{
+display: flex;
+justify-content: center;
+padding: 1vh 0 2vh 0;
+color: #1b66ad;
+font-weight: bold;
+}
+
+
+
+
+
+
+
+
+
